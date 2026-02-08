@@ -26,7 +26,7 @@ class HandTracker:
         if result.hand_landmarks:
             h, w, _ = frame.shape
             hand_landmarks = result.hand_landmarks[0]
-            index_tip = hand_landmarks[8]  # landmark ke-8
+            index_tip = hand_landmarks[8]  
             cx, cy = int(index_tip.x * w), int(index_tip.y * h)
             return cx, cy
         return None

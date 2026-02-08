@@ -1,5 +1,5 @@
 # ================= CAMERA =================
-CAM_WIDTH = 640      # turunkan supaya ringan
+CAM_WIDTH = 700      
 CAM_HEIGHT = 480
 
 # ================= DRAWING =================
